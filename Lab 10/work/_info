@@ -1,0 +1,270 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dD:/ModelSim
+vand_gate
+!s110 1747243217
+!i10b 1
+!s100 d6@Fn`JJLY^Sj^k=bPeId2
+IJ>19MHHQhOz9;34fZLL2M2
+Z0 VDg1SIo80bB@j0V0VzS_@n1
+Z1 dD:/Second Semester/DLD LAbs/Lab 10
+w1747242983
+Z2 8D:/Second Semester/DLD LAbs/Lab 10/half_adder.v
+Z3 FD:/Second Semester/DLD LAbs/Lab 10/half_adder.v
+L0 1
+Z4 OV;L;10.5b;63
+r1
+!s85 0
+31
+!s108 1747243217.000000
+Z5 !s107 D:/Second Semester/DLD LAbs/Lab 10/half_adder.v|
+Z6 !s90 -reportprogress|300|-work|work|-stats=none|D:/Second Semester/DLD LAbs/Lab 10/half_adder.v|
+!i113 1
+Z7 o-work work
+Z8 tCvgOpt 0
+vAnd_gate
+!s110 1747244799
+!i10b 1
+!s100 Qb_D]z5`:0lXMFl<nIIVo0
+I[fclj;`M]:3D4oU_NIRZX3
+R0
+R1
+w1747244556
+R2
+R3
+L0 1
+R4
+r1
+!s85 0
+31
+!s108 1747244799.000000
+R5
+R6
+!i113 1
+R7
+R8
+n@and_gate
+vFull_addder
+Z9 !s110 1747244398
+!i10b 1
+!s100 `T_3F]mGBlh65J^aUC2]>3
+IYL<DEi@87l:HG_kjOooEn2
+R0
+R1
+Z10 w1747244385
+Z11 8D:/Second Semester/DLD LAbs/Lab 10/Full_adder.v
+Z12 FD:/Second Semester/DLD LAbs/Lab 10/Full_adder.v
+L0 1
+R4
+r1
+!s85 0
+31
+Z13 !s108 1747244398.000000
+Z14 !s107 D:/Second Semester/DLD LAbs/Lab 10/Full_adder.v|
+Z15 !s90 -reportprogress|300|-work|work|-stats=none|D:/Second Semester/DLD LAbs/Lab 10/Full_adder.v|
+!i113 1
+R7
+R8
+n@full_addder
+vFull_Adder_Data_Level
+Z16 !s110 1747246347
+!i10b 1
+!s100 4<gi2ALQPe?BW6zO@5dZ02
+IIULH`CF]Y[ScHkZ]MIGH81
+R0
+R1
+Z17 w1747246338
+Z18 8D:/Second Semester/DLD LAbs/Lab 10/full_adderGateLevel.v
+Z19 FD:/Second Semester/DLD LAbs/Lab 10/full_adderGateLevel.v
+L0 1
+R4
+r1
+!s85 0
+31
+Z20 !s108 1747246347.000000
+Z21 !s107 D:/Second Semester/DLD LAbs/Lab 10/full_adderGateLevel.v|
+Z22 !s90 -reportprogress|300|-work|work|-stats=none|D:/Second Semester/DLD LAbs/Lab 10/full_adderGateLevel.v|
+!i113 1
+R7
+R8
+n@full_@adder_@data_@level
+vHalf_Data_Flow
+Z23 !s110 1747245382
+!i10b 1
+!s100 IGYTUoGb<MHe8@CidIObC3
+INbkT:2C4JKDYAiIi;GbEU2
+R0
+R1
+Z24 w1747245373
+Z25 8D:/Second Semester/DLD LAbs/Lab 10/half_gatelevel.v
+Z26 FD:/Second Semester/DLD LAbs/Lab 10/half_gatelevel.v
+L0 1
+R4
+r1
+!s85 0
+31
+Z27 !s108 1747245382.000000
+Z28 !s107 D:/Second Semester/DLD LAbs/Lab 10/half_gatelevel.v|
+Z29 !s90 -reportprogress|300|-work|work|-stats=none|D:/Second Semester/DLD LAbs/Lab 10/half_gatelevel.v|
+!i113 1
+R7
+R8
+n@half_@data_@flow
+vHalf_Gate
+Z30 !s110 1747802657
+!i10b 1
+!s100 Nzi4?@X9]E7oH6G?f:YC;3
+IJR1SN^O^N@gI65EDI9HS_1
+R0
+R1
+Z31 w1747246116
+R2
+R3
+L0 1
+R4
+r1
+!s85 0
+31
+Z32 !s108 1747802656.000000
+R5
+R6
+!i113 1
+R7
+R8
+n@half_@gate
+vmy_gate
+Z33 !s110 1747245228
+!i10b 1
+!s100 F3=cn:SCaaY?kJ_<KEf>S3
+I6[65V4[DlW1`HHZ=fnhKn1
+R0
+R1
+Z34 w1747205813
+R25
+R26
+L0 1
+R4
+r1
+!s85 0
+31
+Z35 !s108 1747245228.000000
+R28
+R29
+!i113 1
+R7
+R8
+vstim_and_gate
+R33
+!i10b 1
+!s100 @4Hd=4;D50G3ahBnJbY5V0
+ILNVVcdVPPheWWmW9z54Lm2
+R0
+R1
+R34
+R25
+R26
+L0 8
+R4
+r1
+!s85 0
+31
+R35
+R28
+R29
+!i113 1
+R7
+R8
+vstim_full_adder
+R9
+!i10b 1
+!s100 Q]BmZ7DATolo2lkJ:M08=2
+ICA4CzX3<g9O5OF17PDB1Z1
+R0
+R1
+R10
+R11
+R12
+L0 13
+R4
+r1
+!s85 0
+31
+R13
+R14
+R15
+!i113 1
+R7
+R8
+vstim_Full_Adder_Data_Level
+R16
+!i10b 1
+!s100 dhh[l83eZNkkdSk_VFTII1
+ImWce`aKgkz^E;=SjR6bAY3
+R0
+R1
+R17
+R18
+R19
+L0 11
+R4
+r1
+!s85 0
+31
+R20
+R21
+R22
+!i113 1
+R7
+R8
+nstim_@full_@adder_@data_@level
+vstim_Half_Data_Level
+R23
+!i10b 1
+!s100 ;_GP_1>DdSjXU5bbn3Xl=1
+I7nfI2e`6gXEomA]4VelnW0
+R0
+R1
+R24
+R25
+R26
+L0 8
+R4
+r1
+!s85 0
+31
+R27
+R28
+R29
+!i113 1
+R7
+R8
+nstim_@half_@data_@level
+vstim_Half_Gate
+R30
+!i10b 1
+!s100 kUn8NdC<bTN5bSb>IIR381
+I1N<=b@A5zmk?hjIB^F0m=1
+R0
+R1
+R31
+R2
+R3
+L0 8
+R4
+r1
+!s85 0
+31
+R32
+R5
+R6
+!i113 1
+R7
+R8
+nstim_@half_@gate

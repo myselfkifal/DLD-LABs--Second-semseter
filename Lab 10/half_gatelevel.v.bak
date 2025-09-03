@@ -1,0 +1,26 @@
+module my_gate (a,b,c,d);
+input a,b;
+output c,d;
+
+and ab(c,a,b);
+xor cd(d,a,b);
+endmodule
+module stim_and_gate;
+reg a,b;
+wire c, d;
+and_gate ans(a,b,c,d);
+initial
+begin
+a=0;
+b=0;
+#20;
+a=0;
+b=1;
+#20;
+a=1;
+b=0;
+#20;
+a=1;
+b=1;
+end
+endmodule

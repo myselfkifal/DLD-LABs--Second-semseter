@@ -1,0 +1,136 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/Users/zulki/Desktop/DLD Lab 7/Xnor
+vmy_circuit1
+Z0 !s110 1747201927
+!i10b 1
+!s100 kD=dhU84e^YUcQeeK5B`[3
+IfMYMBC7AAZWjmU`54GQDa2
+Z1 VDg1SIo80bB@j0V0VzS_@n1
+Z2 dD:/Second Semester/DLD LAbs/Lab 08
+Z3 w1746641099
+Z4 8D:/Second Semester/DLD LAbs/Lab 08/task2.v
+Z5 FD:/Second Semester/DLD LAbs/Lab 08/task2.v
+L0 1
+Z6 OV;L;10.5b;63
+r1
+!s85 0
+31
+Z7 !s108 1747201927.000000
+Z8 !s107 D:/Second Semester/DLD LAbs/Lab 08/task2.v|
+Z9 !s90 -reportprogress|300|-work|work|-stats=none|D:/Second Semester/DLD LAbs/Lab 08/task2.v|
+!i113 1
+Z10 o-work work
+Z11 tCvgOpt 0
+vmy_circuit2
+R0
+!i10b 1
+!s100 JoFjUEG8Xc=;[P5D<L^MF3
+IY6Rzo:aNT7`?8glUFm?M91
+R1
+R2
+Z12 w1746636591
+Z13 8D:/Second Semester/DLD LAbs/Lab 08/task3.v
+Z14 FD:/Second Semester/DLD LAbs/Lab 08/task3.v
+L0 1
+R6
+r1
+!s85 0
+31
+R7
+Z15 !s107 D:/Second Semester/DLD LAbs/Lab 08/task3.v|
+Z16 !s90 -reportprogress|300|-work|work|-stats=none|D:/Second Semester/DLD LAbs/Lab 08/task3.v|
+!i113 1
+R10
+R11
+vmy_xor_gate
+R0
+!i10b 1
+!s100 >^IGZ>9Nlj3iYmSZB2JCK2
+I^6ZjNXb]3<l3:9MQdAjNd1
+R1
+R2
+Z17 w1746636706
+Z18 8D:/Second Semester/DLD LAbs/Lab 08/XOR_gate.v
+Z19 FD:/Second Semester/DLD LAbs/Lab 08/XOR_gate.v
+L0 1
+R6
+r1
+!s85 0
+31
+R7
+Z20 !s107 D:/Second Semester/DLD LAbs/Lab 08/XOR_gate.v|
+Z21 !s90 -reportprogress|300|-work|work|-stats=none|D:/Second Semester/DLD LAbs/Lab 08/XOR_gate.v|
+!i113 1
+R10
+R11
+vstim_circuit1
+R0
+!i10b 1
+!s100 WfhJOCNi<SZ1XDn0VfLo]3
+IJg1fTeF[f_WoG3ZT92jkT3
+R1
+R2
+R3
+R4
+R5
+L0 13
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R10
+R11
+vstim_circuit2
+R0
+!i10b 1
+!s100 E>1MzM0_>2bIe6?@NOQM>1
+IaTdQFKPZSi[84AM9k0g562
+R1
+R2
+R12
+R13
+R14
+L0 12
+R6
+r1
+!s85 0
+31
+R7
+R15
+R16
+!i113 1
+R10
+R11
+vstim_xor_gate
+R0
+!i10b 1
+!s100 0d^^h:1NkAkZLQkIm99Zg1
+I2OGHQTfOoj]KGmzLK20@V2
+R1
+R2
+R17
+R18
+R19
+L0 14
+R6
+r1
+!s85 0
+31
+R7
+R20
+R21
+!i113 1
+R10
+R11

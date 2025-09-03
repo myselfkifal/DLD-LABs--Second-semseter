@@ -1,0 +1,25 @@
+{D:/Second Semester/DLD LAbs/Lab 08/task2.v} {1 {vlog -work work -stats=none {D:/Second Semester/DLD LAbs/Lab 08/task2.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module my_circuit1
+-- Compiling module stim_circuit1
+
+Top level modules:
+	stim_circuit1
+
+} {} {}} {D:/Second Semester/DLD LAbs/Lab 08/XOR_gate.v} {1 {vlog -work work -stats=none {D:/Second Semester/DLD LAbs/Lab 08/XOR_gate.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module my_xor_gate
+-- Compiling module stim_xor_gate
+
+Top level modules:
+	stim_xor_gate
+
+} {} {}} {D:/Second Semester/DLD LAbs/Lab 08/task3.v} {1 {vlog -work work -stats=none {D:/Second Semester/DLD LAbs/Lab 08/task3.v}
+Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+-- Compiling module my_circuit2
+-- Compiling module stim_circuit2
+
+Top level modules:
+	stim_circuit2
+
+} {} {}}
